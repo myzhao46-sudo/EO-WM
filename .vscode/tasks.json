@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "EO-WM: preparation acceptance (no prediction)",
+      "type": "process",
+      "command": "F:\\EO-WM_F-drive\\envs\\eo-wm-win\\Scripts\\python.exe",
+      "args": ["-u", "F:\\EO-WM_F-drive\\experiments\\local-prep-20261127\\acceptance.py"],
+      "options": {"env": {"PYTHONUTF8": "1", "PYTHONIOENCODING": "utf-8"}},
+      "problemMatcher": []
+    }
+  ]
+}
